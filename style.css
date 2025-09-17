@@ -1,0 +1,81 @@
+body{
+       background: linear-gradient(100deg, #ff6a00dc, #ee0979);
+
+}
+
+.container{
+    width: 360px;
+    padding: 33px;
+    background-color: aliceblue;
+    margin-left: 35%;
+    border-radius: 5px;
+    box-shadow: 0px 4px 15px rgba(53, 49, 49, 0.3);
+    margin-top: 30px;
+    
+}
+.container h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+input{
+    width: 260px;
+    padding: 10px;
+    border: 2px solid blueviolet;
+    border-radius: 5px;
+    font-size: 19px;
+
+}
+button{
+    width: 67px;
+    height: 43px;
+    border: 2px solid blueviolet;
+    border-radius: 5px;
+    color: rgb(250, 249, 249);
+    background-color: rgb(23, 25, 170);
+    font-size: 19px;
+    cursor: pointer;
+    
+
+}
+button:hover{
+     background-color: rgb(224, 28, 136);
+}
+
+.container ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    background-color: rgb(215, 223, 224);
+        box-shadow: 0px 4px 15px rgba(211, 29, 29, 0.3);
+
+    
+}
+
+.container li {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    border: 2px solid blueviolet;
+    width: 350px;
+    padding: 3px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 19px;
+          
+
+    
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+    border: blueviolet;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 19px;
+}
+.delete-btn:hover{
+    background-color: rgb(196, 8, 8);
+}
+
